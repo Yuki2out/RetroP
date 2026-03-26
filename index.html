@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARRY.EXE — Y2K CYBER ARENA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="wrap">
+    <canvas id="gc"></canvas>
+    <div id="pFlash"></div>
+    <button id="muteBtn">♫ ON</button>
+
+    <div class="screen" id="menuScreen">
+        <div style="font-size:10px;color:var(--mag);letter-spacing:5px;text-shadow:0 0 6px var(--mag)">YEAR 2000 PRODUCTIONS PRESENTS</div>
+        <div class="logo">PARRY.EXE</div>
+        <div class="sub">CYBER ARENA v2.0 — MILLENNIUM EDITION</div>
+        <div class="ctrls">
+            <span>A / D</span> — MOVE &nbsp;&nbsp; <span>SPACE</span> — JUMP<br>
+            <span>J</span> — ATTACK &nbsp;&nbsp; <span>K</span> or <span>CLICK</span> — PARRY<br>
+            <span>ESC</span> — PAUSE &nbsp;&nbsp; <span>M</span> — MUTE<br>
+            <br><div style="color:var(--mag);font-size:11px">► PARRY ENEMY ATTACKS TO STUN &amp; COUNTER!</div>
+        </div>
+        <button class="btn" id="playBtn">► BOOT GAME</button>
+    </div>
+
+    <div class="screen hidden" id="pauseScreen">
+        <div class="logo" style="font-size:34px">// PAUSED //</div>
+        <div style="font-size:11px;color:#666;letter-spacing:4px">SYSTEM SUSPENDED</div>
+        <button class="btn" id="resumeBtn">► RESUME</button>
+        <button class="btn red" id="toMenuFromPause">✕ MAIN MENU</button>
+    </div>
+
+    <div class="screen hidden" id="goScreen">
+        <div style="font-family:'Orbitron',sans-serif;font-size:12px;color:var(--red);letter-spacing:6px;text-shadow:0 0 10px var(--red)">FATAL ERROR</div>
+        <div class="logo" style="font-size:38px;color:var(--red);text-shadow:0 0 12px var(--red)">GAME OVER</div>
+        <div style="font-size:10px;color:#666;letter-spacing:3px">FINAL SCORE</div>
+        <div style="font-family:'Orbitron',sans-serif;font-size:30px;color:var(--yel);text-shadow:0 0 10px var(--yel)" id="finalScore">000000</div>
+        <div style="font-size:10px;color:#666;letter-spacing:3px;margin-top:6px">PARRIES LANDED</div>
+        <div style="font-family:'Orbitron',sans-serif;font-size:20px;color:var(--cyan)" id="finalParries">00</div>
+        <button class="btn" id="restartBtn">↻ RETRY</button>
+        <button class="btn" id="toMenuFromGO" style="font-size:12px;padding:9px 24px">MAIN MENU</button>
+    </div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
